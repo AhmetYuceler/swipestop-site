@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "platforms": {
+    "instagram": {
+      "reels": [
+        { "match": [{ "viewId": "com.instagram.android:id/clips_viewer_view_pager" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.instagram.android:id/clips_viewer_container" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.instagram.android:id/clips_video_container" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.instagram.android:id/clips_tab", "selected": true }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" }
+      ],
+      "explore": [
+        { "match": [{ "viewId": "com.instagram.android:id/grid_card_layout_container" }], "action": "overlay" }
+      ]
+    },
+    "youtube": {
+      "shorts": [
+        { "match": [{ "viewId": "com.google.android.youtube:id/reel_recycler", "minHeightFraction": 0.5 }], "action": "overlay" },
+        { "match": [{ "viewId": "com.google.android.youtube:id/reel_player_page_container", "minHeightFraction": 0.5 }], "action": "overlay" },
+        { "match": [{ "viewId": "com.google.android.youtube:id/reel_watch_player", "minHeightFraction": 0.5 }], "action": "overlay" },
+        { "match": [{ "viewId": "com.google.android.youtube:id/reel_watch_fragment_root", "minHeightFraction": 0.5 }], "action": "overlay" },
+        { "match": [{ "viewId": "com.google.android.youtube:id/text", "text": "Shorts", "selected": true }], "action": "overlay" }
+      ]
+    },
+    "tiktok": {
+      "forYou": [
+        { "match": [{ "viewId": "com.zhiliaoapp.musically:id/view_pager_layout_wrapper" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.ss.android.ugc.trill:id/view_pager_layout_wrapper" }], "action": "overlay" }
+      ]
+    },
+    "snapchat": {
+      "spotlight": [
+        { "match": [{ "viewId": "com.snapchat.android:id/spotlight_container" }], "action": "overlay" }
+      ],
+      "discover": [
+        { "match": [{ "viewId": "com.snapchat.android:id/df_large_story" }], "action": "overlay" }
+      ]
+    },
+    "facebook": {
+      "reels": [
+        { "match": [{ "windowClass": "com.facebook.fbshorts.viewer.activity.FbShortsViewerActivity" }], "action": "overlay" },
+        { "match": [{ "descContains": "Reels, tab", "selected": true }], "action": "overlay" },
+        { "match": [{ "desc": "FbShortsComposerAttachmentComponentSpec_STICKER" }], "action": "overlay" },
+        { "match": [{ "desc": "FbShortsComposerAttachmentComponentSpec_GIF" }], "action": "overlay" }
+      ],
+      "videos": [
+        { "match": [{ "descContains": "Video, tab", "selected": true }], "action": "overlay" }
+      ]
+    },
+    "x": {
+      "videos": [
+        { "match": [{ "viewId": "com.twitter.android:id/immersive_video_player", "minHeightFraction": 0.5 }], "action": "overlay" },
+        { "match": [{ "viewId": "com.twitter.android:id/video_tab", "selected": true }], "action": "overlay" }
+      ]
+    }
+  },
+  "messageScreens": {
+    "instagram": [
+      { "match": [{ "viewId": "com.instagram.android:id/direct_thread_header" }] },
+      { "match": [{ "viewId": "com.instagram.android:id/direct_inbox_action_bar" }] },
+      { "match": [{ "viewId": "com.instagram.android:id/inbox_refreshable_thread_list_recyclerview" }] },
+      { "match": [{ "viewId": "com.instagram.android:id/row_thread_composer_edittext" }] }
+    ],
+    "snapchat": [
+      { "match": [{ "viewId": "com.snapchat.android:id/chat_input_text_field" }] }
+    ],
+    "linkedin": [
+      { "match": [{ "viewId": "com.linkedin.android:id/messaging_keyboard_text_input_container" }] }
+    ]
+  },
+  "messageLinks": {
+    "instagram": "instagram://direct-inbox"
+  },
+  "browsers": {
+    "com.android.chrome": { "urlBarViewIds": ["com.android.chrome:id/url_bar"] },
+    "com.chrome.beta": { "urlBarViewIds": ["com.chrome.beta:id/url_bar"] },
+    "com.chrome.dev": { "urlBarViewIds": ["com.chrome.dev:id/url_bar"] },
+    "com.chrome.canary": { "urlBarViewIds": ["com.chrome.canary:id/url_bar"] },
+    "com.sec.android.app.sbrowser": { "urlBarViewIds": ["com.sec.android.app.sbrowser:id/location_bar_edit_text"] },
+    "org.mozilla.firefox": { "urlBarViewIds": ["org.mozilla.firefox:id/mozac_browser_toolbar_url_view", "ADDRESSBAR_URL_BOX"] },
+    "com.microsoft.emmx": { "urlBarViewIds": ["com.microsoft.emmx:id/url_bar"] },
+    "com.brave.browser": { "urlBarViewIds": ["com.brave.browser:id/url_bar"] },
+    "com.opera.browser": { "urlBarViewIds": ["com.opera.browser:id/url_field"] },
+    "com.opera.mini.native": { "urlBarViewIds": ["com.opera.mini.native:id/url_field"] },
+    "com.opera.gx": { "urlBarViewIds": ["com.opera.gx:id/addressbarEdit", "com.opera.gx:id/url_field"] },
+    "com.duckduckgo.mobile.android": { "urlBarViewIds": ["com.duckduckgo.mobile.android:id/omnibarTextInput"] }
+  },
+  "shortVideoUrls": [
+    "(^|\\.)youtube\\.com/shorts(/|$|\\?)",
+    "(^|\\.)instagram\\.com/reels?(/|$|\\?)",
+    "(^|\\.)tiktok\\.com(/|$|\\?)",
+    "(^|\\.)facebook\\.com/reels?(/|$|\\?)",
+    "(^|\\.)snapchat\\.com/spotlight(/|$|\\?)",
+    "(^|\\.)clips\\.twitch\\.tv(/|$|\\?)",
+    "(^|\\.)twitch\\.tv/[^/]+/clip/"
+  ]
+}
