@@ -4,8 +4,8 @@
     "instagram": {
       "reels": [
         { "match": [{ "viewId": "com.instagram.android:id/clips_viewer_view_pager" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
-        { "match": [{ "viewId": "com.instagram.android:id/clips_viewer_container" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
-        { "match": [{ "viewId": "com.instagram.android:id/clips_video_container" }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.instagram.android:id/clips_viewer_container", "minHeightFraction": 0.5 }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
+        { "match": [{ "viewId": "com.instagram.android:id/clips_video_container", "minHeightFraction": 0.5 }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" },
         { "match": [{ "viewId": "com.instagram.android:id/clips_tab", "selected": true }], "excludes": [{ "viewId": "com.instagram.android:id/sender_username_or_fullname" }], "action": "overlay" }
       ],
       "explore": [
