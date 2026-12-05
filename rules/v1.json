@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "platforms": {
     "instagram": {
       "reels": [
@@ -38,9 +38,7 @@
     "facebook": {
       "reels": [
         { "match": [{ "windowClass": "com.facebook.fbshorts.viewer.activity.FbShortsViewerActivity" }], "action": "overlay" },
-        { "match": [{ "descContains": "Reels, tab", "selected": true }], "action": "overlay" },
-        { "match": [{ "desc": "FbShortsComposerAttachmentComponentSpec_STICKER" }], "action": "overlay" },
-        { "match": [{ "desc": "FbShortsComposerAttachmentComponentSpec_GIF" }], "action": "overlay" }
+        { "match": [{ "descContains": "Reels, tab", "selected": true }], "action": "overlay" }
       ],
       "videos": [
         { "match": [{ "descContains": "Video, tab", "selected": true }], "action": "overlay" }
